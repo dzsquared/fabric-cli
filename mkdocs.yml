@@ -63,9 +63,12 @@ nav:
               - Conceptual Hierarchy: essentials/hierarchy.md
               - Resource Types: essentials/resource_types.md
               - CLI Parameters: essentials/parameters.md
+              - CLI Input: essentials/input.md
+              - Output Format: essentials/output_format.md
               - Modes: essentials/modes.md
               - Settings: essentials/settings.md
               - Environment Variables: essentials/env_vars.md
+              - Autocompletion: essentials/autocompletion.md
               - File Storage: essentials/file_storage.md
               - Caching: essentials/cache.md
               - Exit Codes: essentials/exit_codes.md
